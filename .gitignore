@@ -1,0 +1,14 @@
+# Sanal ortam ve önbellek
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Eğitilmiş modeller ve indeksler (kod çalışınca yeniden oluşturulur)
+*.pkl
+*.h5
+*.keras
+
+# Veri seti (README'deki açıklamaya bakın)
+*.csv
