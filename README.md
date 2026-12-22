@@ -27,7 +27,7 @@ ML chatbot'una "space adventure" yazıldığında verdiği ilk öneriler arasın
 
 Film verisini Hugging Face'teki bir film veri setinden aldım. Önce veriyi temizledim, ardından üç chatbot'ta da bu temizlenmiş hâlini kullandım. Temizlenmiş veride yaklaşık 9.900 film ve iki sütun var: `title` (film adı) ve `overview` (İngilizce film özeti).
 
-Kodlar, her klasörde `movie_posters_cleaned.csv` adlı bu dosyayı bekliyor. Veri dosyasını repoya eklemedim. Aynı iki sütuna sahip herhangi bir film listesiyle kodlar çalışır.
+Temizlenmiş veri `movie_posters_cleaned.csv` adıyla iki klasörde de hazır duruyor, yani projeyi indirdikten sonra ayrıca veri indirmeniz gerekmiyor.
 
 ### Nasıl çalıştırılır
 
@@ -70,7 +70,7 @@ I use a pretrained sentence embedding model (`all-MiniLM-L6-v2`, Sentence-Transf
 
 I took the movie data from a movie dataset on Hugging Face. I cleaned it first and then used the cleaned version in all three chatbots. The cleaned data has about 9,900 movies and two columns: `title` (movie title) and `overview` (English plot summary).
 
-The scripts expect this file, named `movie_posters_cleaned.csv`, in each folder. I did not include the data file in the repository. The code works with any movie list that has these two columns.
+The cleaned data is included in both folders as `movie_posters_cleaned.csv`, so you do not need to download anything else after cloning the project.
 
 ### How to run
 

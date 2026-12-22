@@ -9,6 +9,3 @@ __pycache__/
 *.pkl
 *.h5
 *.keras
-
-# Temizlenmiş veri seti (Hugging Face kaynaklı, README'ye bakın)
-*.csv
