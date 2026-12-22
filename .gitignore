@@ -10,5 +10,5 @@ __pycache__/
 *.h5
 *.keras
 
-# Veri seti (README'deki açıklamaya bakın)
+# Temizlenmiş veri seti (Hugging Face kaynaklı, README'ye bakın)
 *.csv

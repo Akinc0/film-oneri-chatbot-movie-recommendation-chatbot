@@ -25,7 +25,9 @@ ML chatbot'una "space adventure" yazıldığında verdiği ilk öneriler arasın
 
 ### Veri seti
 
-Kodlar, her klasörde `movie_posters_cleaned.csv` adlı bir dosya bekliyor. Dosyada iki sütun olmalı: `title` (film adı) ve `overview` (İngilizce film özeti). Ben yaklaşık 9.900 filmlik bir liste kullandım. Veri setini kaynağının lisansı belirsiz olduğu için repoya eklemedim. Aynı sütunlara sahip herhangi bir film listesiyle kodlar çalışır.
+Film verisini Hugging Face'teki bir film veri setinden aldım. Önce veriyi temizledim, ardından üç chatbot'ta da bu temizlenmiş hâlini kullandım. Temizlenmiş veride yaklaşık 9.900 film ve iki sütun var: `title` (film adı) ve `overview` (İngilizce film özeti).
+
+Kodlar, her klasörde `movie_posters_cleaned.csv` adlı bu dosyayı bekliyor. Veri dosyasını repoya eklemedim. Aynı iki sütuna sahip herhangi bir film listesiyle kodlar çalışır.
 
 ### Nasıl çalıştırılır
 
@@ -66,7 +68,9 @@ I use a pretrained sentence embedding model (`all-MiniLM-L6-v2`, Sentence-Transf
 
 ### Dataset
 
-The scripts expect a file named `movie_posters_cleaned.csv` in each folder, with two columns: `title` (movie title) and `overview` (English plot summary). I used a list of about 9,900 movies. I did not include the dataset in the repository because the license of its source is unclear. The code works with any movie list that has these two columns.
+I took the movie data from a movie dataset on Hugging Face. I cleaned it first and then used the cleaned version in all three chatbots. The cleaned data has about 9,900 movies and two columns: `title` (movie title) and `overview` (English plot summary).
+
+The scripts expect this file, named `movie_posters_cleaned.csv`, in each folder. I did not include the data file in the repository. The code works with any movie list that has these two columns.
 
 ### How to run
 
